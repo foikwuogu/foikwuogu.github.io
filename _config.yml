@@ -7,10 +7,10 @@
 # ===================================================================
 
 locale                   : "en-US"
-title                    : "Friday O. Ikwuogu"
+title                    : "Ogochukwu Friday Ikwuogu"
 title_separator          : "-"
-name                     : &name "Friday O. Ikwuogu"
-description              : &description "PhD Researcher."
+name                     : &name "Ogochukwu Friday Ikwuogu"
+description              : &description "Information Security Engineer and Independent Researcher"
 url                      : "https://foikwuogu.github.io"
 baseurl                  : ""                                    # subpath if not using a user/org site, e.g. "/repo-name"
 repository               : "foikwuogu/foikwuogu.github.io"
@@ -49,15 +49,15 @@ plugins:
 author:
   name             : *name
   avatar           : "/images/profile.jpg"
-  bio              : "Independent Researcher (AI & Critical Infrastructure)"
-  location         : "Midland Tx USA"
+  bio              : "Information Security Engineer and Independent Researcher"
+  location         : "Odessa, Texas, USA"
   employer         :
   uri              :
-  email            : "friday.ikwuogu@gmail.com"
+  email            : "fo.ikwuogu@gmail.com"
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
-      url: "mailto:friday.ikwuogu@gmail.com"
+      url: "mailto:fo.ikwuogu@gmail.com"
     - label: "School Email"
       icon: "fas fa-fw fa-school"
       url: "mailto:ikwuogu_f57913@utpb.edu"
@@ -72,10 +72,13 @@ author:
       url: "https://orcid.org/0009-0009-2222-1318"
     - label: "Google Scholar"
       icon: "ai ai-google-scholar-square"
-      url: "https://scholar.google.com/citations?hl=en&authuser=1&user=XADxRNkAAAAJ"
+      url: "https://scholar.google.com/citations?user=XADxRNkAAAAJ"
     - label: "ResearchGate"
       icon: "ai ai-researchgate"
-      url: "https://www.researchgate.net/profile/Friday-O-Ikwuogu/research"
+      url: "https://www.researchgate.net/profile/Friday-O-Ikwuogu"
+    - label: "IEEE DataPort"
+      icon: "fas fa-fw fa-database"
+      url: "https://ieee-dataport.org/authors/friday-ogochukwu-ikwuogu"
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/fo.ikwuogu"

@@ -6,130 +6,138 @@ author_profile: true
 redirect_from:
   - /resume
 ---
-You can download a PDF copy of my CV [here](/files/friday-ikwuogu-cv.pdf).
+You can download a PDF copy of my CV [here](/files/friday-ikwuogu-cv.pdf). This page mirrors that PDF.
 
-This page is maintained as a live version of my CV and can be updated directly as my academic, research, and professional record evolves.
-
-Education
+Professional Profile
 ======
-* M.S. in Computer Science, University of Texas Permian Basin, Graduated May 2024 (GPA 4.00/4.00)
-* M.S. in Information Technology, National Open University of Nigeria, 2019 
-* B.S. in Electrical & Electronic Engineering, University of Ibadan, Nigeria, 2011
+Information security engineer and independent researcher working at the intersection of cybersecurity, operational technology (OT), and U.S. energy infrastructure. I combine nearly a decade of hands-on network, identity, and security engineering in telecommunications and energy operations with an open, reproducible research program on oil-and-gas OT vulnerability prioritization, post-quantum cryptography (PQC) readiness for pipeline and grid systems, and the alignment of federal pipeline security requirements to technical controls. Research outputs are released as public datasets, software tools, technical reports, and preprints with persistent identifiers so that operators, regulators, and other researchers can reuse and verify them.
 
-Research Experience
+Research Record at a Glance
 ======
-* **Aug 2022 – May 2024**: Graduate Research Assistant, University of Texas Permian Basin, USA
-  * Conducted interdisciplinary research in computer networking, cloud-native systems, cybersecurity, and distributed computing while supporting faculty-led research and IT initiatives
-  * Conducted comprehensive literature reviews on SDN, cloud-native architectures, AI, and next-generation communication systems
-  * Performed system modeling, performance analysis, and technical evaluation of networked and distributed computing environments
-  * Investigated AI-assisted approaches for improving network performance, infrastructure resilience, and intelligent system management
-  * Prepared technical reports, research documentation, and contributed to peer-reviewed scholarly manuscripts
+* 80 citations; h-index 4; i10-index 3 ([Google Scholar](https://scholar.google.com/citations?user=XADxRNkAAAAJ), as of November 2026)
+* 145 verified peer reviews for IEEE Access (Web of Science reviewer record)
+* Technical Paper Reviewer, IEEE Texas Power and Energy Conference (TPEC) 2027
+* 10 peer-reviewed journal articles; 8 preprints; 4 graduate deposits, each with a DOI
+* 14 public software repositories at [github.com/foikwuogu](https://github.com/foikwuogu)
+* 4 BusinessDay articles and a Guardian (Nigeria) profile
+* [Quantum-Safe Pipeline Notes](https://foikwuogu.github.io/quantum-safe-pipeline-notes/), a monthly technical blog with each issue DOI-archived
+
+Core Areas of Expertise
+======
+Critical Infrastructure and Energy OT Security &middot; Post-Quantum Cryptography Readiness and Cryptographic Bills of Materials &middot; ICS/OT Vulnerability Prioritization &middot; Pipeline Security Policy-to-Control Crosswalks (TSA, NIST, IEC 62443) &middot; Identity and Access Management Across the IT/OT Boundary &middot; Cybersecurity Architecture and Governance &middot; Zero-Trust Security &middot; Enterprise Network Infrastructure &middot; 5G and Software-Defined Networking &middot; AI-Enabled Security and Predictive Maintenance &middot; Reproducible Research Software &middot; Technical Peer Review &middot; Engineering Education and Mentorship
 
 Professional Experience
 ======
-* **Sept 2025 – Present**: IT Client Support Specialist (Contract), EPMS – Energy Transfer, Midland, TX
-  * Support enterprise network infrastructure involving TCP/IP, DNS, DHCP, VPN, Active Directory, and Microsoft Entra ID
-  * Lead enterprise identity and access management initiatives strengthening secure access across corporate and OT environments
-  * Direct cybersecurity governance through access controls, endpoint security strategies, and vulnerability management
-  * Standardize technology lifecycle management and compliance aligned with IEC 62443 and NIST frameworks
+* **2025 – Present**: IT Client Support Technician, PPM Solutions, Inc. (EPMS) / Energy Transfer, Midland, Texas
+  * Supports identity and access management using Microsoft Active Directory and Microsoft Entra ID across corporate and OT environments
+  * Contributes to access control, endpoint security, and vulnerability management practices intended to strengthen infrastructure resilience
+  * Works with engineering, security, and vendor teams on enterprise technology solutions and operational support
+  * Supports technology lifecycle and compliance processes aligned with IEC 62443, NIST guidance, and corporate security standards
 
-* **May 2024 – Aug 2025**: IT Field & Infrastructure Engineer (Contract), Synergy Consultant – Marathon Petroleum, Midland, TX
-  * Led design and deployment of secure, resilient enterprise network infrastructure across geographically distributed operational sites
-  * Installed and configured Cisco routers, switches, wireless infrastructure, and enterprise communication systems
-  * Served as primary IT lead in cross-functional collaboration with engineering teams on infrastructure modernization
+* **2025**: IT Field Technician, Synergy Consulting Group, Inc. / Marathon Petroleum, Midland, Texas
+  * Deployed secure, resilient enterprise network infrastructure across geographically distributed operational sites
+  * Collaborated with engineering teams on integration of legacy OT environments with modern cloud-enabled infrastructure
+  * Supported operational reliability through infrastructure lifecycle management, standardized provisioning, and enterprise technology practices
+  * Supported telecommunications infrastructure for geographically distributed operational sites, including radio and microwave links, antennas, fiber, and SCADA telemetry connectivity for energy operations
 
-* **June 2024 – April 2025**: Technical Support Analyst / IT Technical Analyst (Contract), Ovation Workplace Inc. – ExxonMobil, Midland, TX
-  * Led resolution of complex Tier III enterprise incidents, reducing mean time to resolution (MTTR) via ServiceNow
-  * Directed Microsoft 365 identity modernization initiatives and secure remote access solutions
-  * Resolved incidents involving Active Directory, Microsoft Entra ID, VPN connectivity, and enterprise endpoints
+* **2024**: IT Technical Analyst, Ovation / ExxonMobil
+  * Resolved complex Tier III enterprise incidents using ServiceNow incident-management processes and analytics
+  * Supported Microsoft 365 identity modernization and secure remote-access solutions
 
-* **Aug 2022 – May 2024**: Graduate Research Assistant (IT & Systems Support), University of Texas Permian Basin, Odessa, TX
-  * Supported campus network systems while participating in research involving distributed systems and cloud computing
+* **2022**: Graduate Research Assistant, University of Texas Permian Basin, Odessa, Texas
+  * Supported the maintenance, availability, and security of campus computing and network infrastructure serving academic and research users
+  * Administered SQL databases and data-processing systems, building the data-handling and reproducibility practices later applied to public critical-infrastructure security datasets
+  * Conducted research on scalable and secure computing environments, including data security in fog-cloud IoT systems and the performance of AES and Camellia encryption
+  * Prepared technical documentation and research reports, and contributed to peer-reviewed publications in cybersecurity and secure computing
 
-* **2015**: IT Security Officer, Petroleum Training Institute
-  * Led design, procurement, and deployment of enterprise-grade next-generation firewall solutions
-  * Directed development of enterprise security policies, compliance programs, and cybersecurity awareness initiatives
+* **2017**: IT Technical & Security Engineer, Unicus Technology
+  * Led design, procurement, and deployment of next-generation firewall solutions
+  * Developed and supported enterprise security policies, compliance programs, and cybersecurity awareness initiatives
+  * Supported the Petroleum Training Institute (PTI) ICT department on enterprise security projects, including next-generation firewall and IDS/IPS deployment
+  * Supported telecommunications and data-network infrastructure for institutional clients, including carrier circuits, fiber, VoIP, wireless access points, and Power over Ethernet (PoE) deployments
 
-* **Mar 2009 – Dec 2010**: Network Engineering Intern, Nokia Siemens Networks, Lagos, Nigeria
-  * Supported communication infrastructure implementation and maintenance, including routing, switching, and hardware lifecycle management
-  * Assisted in design and deployment of core network infrastructure using BGP, OSPF, EIGRP, and VRF
-
-Entrepreneurial Experience
+Independent Research Program
 ======
-  * Strategic leadership in designing and delivering cybersecurity awareness and digital skills initiatives
-  * Directed development of industry-aligned cybersecurity training programs and enterprise technology solutions
-* **2017 – Present**: Co-Founder, ABBI Elite Forum (Non-Profit Organization)
-  * Designed community engagement frameworks and educational outreach initiatives fostering leadership, scholarship, and technology-driven advancement
+* **2022 – Present**: Independent Researcher, Odessa, Texas
+  * Leads an open research program on cybersecurity for U.S. oil-and-gas and electric-grid operational technology
+  * Builds and maintains public datasets that join federal sources (CISA ICS advisories, the Known Exploited Vulnerabilities catalog, PHMSA pipeline incident reports, and DOE Form OE-417 grid disturbance reports) for sector-specific analysis
+  * Develops open-source tools that let operators prioritize OT vulnerabilities, inventory cryptography in control-room protocols, and map TSA pipeline security requirements to NIST SP 800-82, NIST SP 800-53, IEC 62443, CIS Controls v8, and NIST CSF 2.0
+  * Publishes annual and baseline reports on OT vulnerability exposure and post-quantum readiness across the energy OT stack
+  * Releases every output with documentation, verification checklists, open licenses, and a Zenodo or IEEE DataPort DOI (see [Research](/research/) and [Software](/software/))
 
-Publications
+Entrepreneurial and Organizational Leadership
 ======
-See the full list on the [Publications](/publications/) page. Current citation metrics are on [Google Scholar](https://scholar.google.com/citations?user=XADxRNkAAAAJ). Peer reviewer for IEEE Access.
+* **2017 – Present**: Founder and Managing Director, SchoolGrade Link
+  * Founded and leads a registered technology business focused on cybersecurity education, digital workforce development, and enterprise technology solutions
+  * Develops cybersecurity-awareness and digital-skills initiatives intended to strengthen workforce capability and cyber resilience
+  * Directs development of industry-aligned training programs and technology solutions supporting technical competency, data protection, and digital transformation
+* **2017 – Present**: Co-Founder, Abbi Elite Forum
+  * Developed community-engagement and educational-outreach initiatives supporting professional growth and leadership development
 
-Peer-Review and Editorial Service
+Education
 ======
-* **2024 – Present**: Active Peer Reviewer, IEEE Access
-  * Areas: SDN, 5G/6G wireless communications, network performance optimization, AI for communication systems, federated learning, graph neural networks, reinforcement learning, IoT, cybersecurity, cloud/edge computing
-  * Reviews research manuscripts, delivering assessments of methodology, innovation, and technical contribution
+* M.S., Computer Science — University of Texas Permian Basin, Odessa, Texas, USA (2024). GPA 4.00/4.00; Graduate Research Assistant, 2022–2024
+* M.S., Information Technology — National Open University of Nigeria (2019)
+* B.S., Electrical/Electronic Engineering — University of Ibadan, Nigeria (2011)
 
-Institutional Leadership & Service
+Publications, Preprints, and Datasets
 ======
-* IEEE South Plains Section — Educational Activities Leader: regional engineering education programs, technical curriculum review, and STEM advancement initiatives
-* Professional Mentorship: developed workshops mentoring early-career engineers toward global competency frameworks such as the BCS Chartered IT Professional (CITP)
-* Research Mentor, Data Analytics — Tomorrow's Leaders Today (TLT), Inc., Spring 2024 – Spring 2025: mentored undergraduate interns in data collection, analysis, research design, and technical writing
+The full list of peer-reviewed articles, preprints, graduate deposits, technical reports, and datasets, each with its DOI, is on the [Publications](/publications/) and [Research](/research/) pages. Current citation metrics are on [Google Scholar](https://scholar.google.com/citations?user=XADxRNkAAAAJ).
 
-Teaching Interests
+Technical Writing and Media
 ======
-Computer Networks &middot; Data Analytics &middot; Artificial Intelligence &middot; Cloud Computing &middot; Research Methodology &middot; Database Systems &middot; Enterprise Information Systems
+* **Quantum-Safe Pipeline Notes** (technical blog), 2026 – Present: monthly blog on post-quantum cryptography and OT security for U.S. oil and gas pipelines; each issue archived on Zenodo with a DOI ([read it](https://foikwuogu.github.io/quantum-safe-pipeline-notes/))
+* BusinessDay (Nigeria) — [AI and ML in Public Safety: Enhancing Security in Nigerian Cities](https://businessday.ng/opinion/article/ai-and-ml-in-public-safety-enhancing-security-in-nigerian-cities/)
+* BusinessDay (Nigeria) — [Securing Africa's Digital Future: Why Quantum Readiness Can't Wait](https://businessday.ng/opinion/article/securing-africas-digital-future-why-quantum-readiness-cant-wait/)
+* BusinessDay (Nigeria) — [Building a Digital-First Economy: The Pathway to Nigeria's $1 Trillion GDP Goal](https://businessday.ng/opinion/article/building-a-digital-first-economy-the-pathway-to-nigerias-1-trillion-gdp-goal/)
+* BusinessDay (Nigeria) — [Digital Infrastructure, IoT, and Nigeria's Industrial Readiness Question](https://businessday.ng/opinion/article/digital-infrastructure-iot-and-nigerias-industrial-readiness-question/)
+* The Guardian (Nigeria) — Profile: [Pioneering Digital Resilience: How Ogochukwu Friday Ikwuogu Is Contributing to Enterprise Technology and Cybersecurity in Nigeria](https://guardian.ng/technology/pioneering-digital-resilience-how-ogochukwu-friday-ikwuogu-is-contributing-to-enterprise-technology-and-cybersecurity-in-nigeria/), by Dennis Erezi, Technology section
 
-Skills
+Conferences, Summits, and Technical Meetings
 ======
-* **Programming**: Python, SQL, PowerShell
-* **Computer Networks**: TCP/IP, SDN, Cisco Routing and Switching, VLANs, VPN, DNS, DHCP, BGP/OSPF/EIGRP/VRF, Wireless Networking
-* **Cloud & Distributed Systems**: Microsoft Azure, Microsoft Entra ID, Google Cloud Platform, IBM Cloud, Docker, Windows Server, Linux
-* **Enterprise & Security**: Microsoft 365, Active Directory, ServiceNow, Endpoint Management, IEC 62443, NIST Frameworks, Zero Trust Architecture
-* **Research Skills**: Network Performance Modeling, Experimental Evaluation, Literature Review, Technical Writing, Research Methodology, System Modeling
+* IEEE Texas Power and Energy Conference (TPEC) 2027 — submitted paper, "Counting What Incident Reports Cannot See" (under review); technical paper reviewer
+* 34th COREN Engineering Assembly (2026), *Advancing Public Safety in Nigeria through Strategic Engineering Regulation*
+* NSE International Engineering Conference (2025), *Engineering Innovation for a Sustainable Blue Economy*
 
-Certifications
+Public-Sector Technical Contributions
 ======
-* Cisco Certified Network Associate (CCNA Routing & Switching)
-* ITIL Foundation Certification
-* IBM Introduction to Cloud Computing
-* Google Cloud Platform Fundamentals: Core Infrastructure
-* Python Programming / Using Python for Automation
-* Microsoft Azure Networking Concepts &middot; Azure DevOps Fundamentals &middot; Docker on Azure
-* Learning ServiceNow
-* Technical Support Fundamentals (Coursera)
-* Health Informatics and Technology (UTHealth Houston)
-* Advanced Networking (Delta State Ministry of Science and Technology)
+* Comment on the NIST Request for Information, "Modernizing the National Vulnerability Database in the Age of AI," Docket NIST-2026-0100 (October 2026), addressing data quality, identifier completeness, and machine-readable vulnerability enrichment
+* Public comment on the NIST SP 800-82 Rev. 4 initial public draft, *Guide to Operational Technology (OT) Security* (October 4, 2026). DOI: [10.5281/zenodo.23149940](https://doi.org/10.5281/zenodo.23149940)
+* Comment concerning FERC-725S information collection and EOP-004-5 event reporting, Docket RD26-8-000 (October 26, 2026), drawing on work involving public electric-disturbance and infrastructure-incident data
 
-Professional Memberships
+Peer Review, Professional Service, and Mentorship
 ======
-* Institute of Electrical and Electronics Engineers (IEEE) — Senior Member
+* Peer reviewer, *IEEE Access* (2024 – Present): 145 verified reviews recorded in Web of Science, in computing, artificial intelligence, wireless communications, and emerging technologies
+* Technical paper reviewer, IEEE Texas Power and Energy Conference (TPEC) 2027
+* Volunteer judge, ISACA Foundation scholarships (November 2026): reviewed 30–31 of 2,000+ applications
+* IEEE South Plains Section — Educational Activities Leader (2025–2027), supporting engineering education, technical curriculum review, STEM advancement, and regional educational activities
+* IEEE Computer Society Region 8 AI Caravan (2026) — Instructor, AI Viber track (32 hours, 16 online sessions, October–November 2026; course materials DOI: [10.5281/zenodo.23004667](https://doi.org/10.5281/zenodo.23004667)) and AI Junior track (slides and training module DOI: [10.5281/zenodo.23005192](https://doi.org/10.5281/zenodo.23005192))
+* Organized and presented an online IEEEXtreme 20.0 awareness session (October 10, 2026) for students of the Petroleum Training Institute (Warri), the University of Ibadan IEEE student chapter, and the University of Texas Permian Basin
+* Developed professional mentorship workshop materials aligned with the British Computer Society Chartered IT Professional framework. DOI: [10.5281/zenodo.22858230](https://doi.org/10.5281/zenodo.22858230)
+* Developed IEEE South Plains Section-aligned mentorship workshop materials on engineering roles in infrastructure resilience (August 2025). DOI: [10.5281/zenodo.22858920](https://doi.org/10.5281/zenodo.22858920)
+* Developed IET educational awareness materials on critical-infrastructure awareness for emerging engineers (August 2025). DOI: [10.5281/zenodo.22864273](https://doi.org/10.5281/zenodo.22864273)
+
+Professional Memberships and Credentials
+======
+* IEEE — Senior Member
 * IEEE Computer Society — Senior Member
-* IEEE Young Professionals
-* British Computer Society (BCS) — Professional Member, UK
-* Institution of Engineering and Technology (IET) — Member, UK
-* Nigerian Institution of Professional Engineers and Scientists (NIPES) — Fellow Membership
-* Council for the Regulation of Engineering in Nigeria (COREN) — Licensed to Practice
+* Nigerian Institution of Professional Engineers and Scientists (NIPES) — Corporate Member
+* British Computer Society (BCS) — Professional Member
+* Institution of Engineering and Technology (IET) — Member
+* Council for the Regulation of Engineering in Nigeria (COREN) — Licensed to practice
 * Nigerian Society of Engineers (NSE) — Corporate Member
 * Society of Petroleum Engineers (SPE) — Professional Member
-* National Society of Black Engineers (NSBE) — Professional Member, USA
+* National Society of Black Engineers (NSBE) — Professional Member
 
-Conferences & Professional Development
+Technical Skills
 ======
-* 34th COREN Engineering Assembly — 2026, *Advancing Public Safety in Nigeria through Strategic Engineering Regulation*
-* Nigerian Society of Engineers (NSE) International Engineering Conference — 2025, *Engineering Innovation for a Sustainable Blue Economy*
-* IEEE Continuing Education — *AI Unpacked: What Leaders Need to Know to Stay Ahead*, 2025
+* **Networking**: BGP, OSPF, EIGRP, VRF, enterprise routing and switching
+* **Identity and enterprise platforms**: Microsoft Active Directory, Microsoft Entra ID, Microsoft 365, ServiceNow
+* **Security and governance**: access controls, endpoint security, vulnerability management, next-generation firewalls, zero-trust concepts, IEC 62443, NIST SP 800-82 and SP 800-53, TSA pipeline security directives, NIST CSF 2.0
+* **Research and development**: Python data pipelines and packaging, static web tools (GitHub Pages), reproducible releases with Zenodo DOIs, OT/ICS vulnerability analysis, post-quantum cryptography readiness (FIPS 203–205), 5G/SDN security, AI-enabled security and predictive maintenance
 
-Awards & Honors
+Certifications and Professional Training
 ======
-* Graduate Research Assistantship, University of Texas Permian Basin, Aug 2022 – May 2024 — maintained 4.00/4.00 GPA throughout the M.S. Computer Science program
-
-Media Contributions
-======
-* BusinessDay Nigeria — "AI and ML in Public Safety: Enhancing Security in Nigerian Cities"
-* BusinessDay Nigeria — "Building a Digital-First Economy: The Pathway to Nigeria's $1 Trillion GDP Goal on the African Continent"
-* BusinessDay Nigeria — "Quantum Risk Is a Global Risk: Why the World's Financial Systems Must Prepare Now"
-* BusinessDay Nigeria — "Digital Infrastructure and IoT Innovation in Nigeria's IT & Energy Industry"
-* ThisDay Nigeria — "Where Cybersecurity Meets Energy Security"
-* Daily Trust — "Pioneering Digital Resilience: Contributions to Enterprise Technology and Cybersecurity in Nigeria"
+* Cisco Certified Network Associate (CCNA), Cisco Systems. Cisco ID CSCO12011476; earned September 2011
+* CCNA Routing and Switching (course), Petroleum Training Institute, Nigeria, August 8 to October 8, 2011
+* Advanced Networking Training (ICT-YEP), Delta State Ministry of Science and Technology, Nigeria. Certificate of participation awarded January 24, 2022

@@ -11,7 +11,7 @@ The following professional memberships reflect my ongoing engagement with engine
 * **IEEE Young Professionals** — Member — Current
 * **British Computer Society (BCS), UK** — Professional Member — Current
 * **Institution of Engineering and Technology (IET), UK** — Member — Current
-* **Nigerian Institution of Professional Engineers and Scientists (NIPES)** — Fellow Member — Current
+* **Nigerian Institution of Professional Engineers and Scientists (NIPES)** — Corporate Member — Current
 * **Council for the Regulation of Engineering in Nigeria (COREN)** — Licensed Member — Current
 * **Nigerian Society of Engineers (NSE)** — Corporate Member — Current
 * **Society of Petroleum Engineers (SPE)** — Professional Member — Current
