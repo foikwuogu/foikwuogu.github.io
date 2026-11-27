@@ -17,9 +17,9 @@ Research Record at a Glance
 * 80 citations; h-index 4; i10-index 3 ([Google Scholar](https://scholar.google.com/citations?user=XADxRNkAAAAJ), as of November 2026)
 * 145 verified peer reviews for IEEE Access (Web of Science reviewer record)
 * Technical Paper Reviewer, IEEE Texas Power and Energy Conference (TPEC) 2027
-* 10 peer-reviewed journal articles; 8 preprints; 4 graduate deposits, each with a DOI
+* 10 peer-reviewed journal articles; 9 preprints; 4 graduate deposits, each with a DOI
 * 14 public software repositories at [github.com/foikwuogu](https://github.com/foikwuogu)
-* 4 BusinessDay articles and a Guardian (Nigeria) profile
+* 4 BusinessDay articles; features in The Guardian (Nigeria) and ThisDay (Nigeria)
 * [Quantum-Safe Pipeline Notes](https://foikwuogu.github.io/quantum-safe-pipeline-notes/), a monthly technical blog with each issue DOI-archived
 
 Core Areas of Expertise
@@ -82,7 +82,7 @@ Education
 
 Publications, Preprints, and Datasets
 ======
-The full list of peer-reviewed articles, preprints, graduate deposits, technical reports, and datasets, each with its DOI, is on the [Publications](/publications/) and [Research](/research/) pages. Current citation metrics are on [Google Scholar](https://scholar.google.com/citations?user=XADxRNkAAAAJ).
+A Cryptographic Bill of Materials for the Pipeline Control Room is under review at the *International Journal of Critical Infrastructure Protection* (preprint DOI: [10.5281/zenodo.23202089](https://doi.org/10.5281/zenodo.23202089)). The full list of peer-reviewed articles, preprints, graduate deposits, technical reports, and datasets, each with its DOI, is on the [Publications](/publications/) and [Research](/research/) pages. Current citation metrics are on [Google Scholar](https://scholar.google.com/citations?user=XADxRNkAAAAJ).
 
 Technical Writing and Media
 ======
@@ -92,6 +92,7 @@ Technical Writing and Media
 * BusinessDay (Nigeria) — [Building a Digital-First Economy: The Pathway to Nigeria's $1 Trillion GDP Goal](https://businessday.ng/opinion/article/building-a-digital-first-economy-the-pathway-to-nigerias-1-trillion-gdp-goal/)
 * BusinessDay (Nigeria) — [Digital Infrastructure, IoT, and Nigeria's Industrial Readiness Question](https://businessday.ng/opinion/article/digital-infrastructure-iot-and-nigerias-industrial-readiness-question/)
 * The Guardian (Nigeria) — Profile: [Pioneering Digital Resilience: How Ogochukwu Friday Ikwuogu Is Contributing to Enterprise Technology and Cybersecurity in Nigeria](https://guardian.ng/technology/pioneering-digital-resilience-how-ogochukwu-friday-ikwuogu-is-contributing-to-enterprise-technology-and-cybersecurity-in-nigeria/), by Dennis Erezi, Technology section
+* ThisDay (Nigeria) — Feature: "Where Cybersecurity Meets Energy Security"
 
 Conferences, Summits, and Technical Meetings
 ======
@@ -108,7 +109,7 @@ Public-Sector Technical Contributions
 Peer Review, Professional Service, and Mentorship
 ======
 * Peer reviewer, *IEEE Access* (2024 – Present): 145 verified reviews recorded in Web of Science, in computing, artificial intelligence, wireless communications, and emerging technologies
-* Technical paper reviewer, IEEE Texas Power and Energy Conference (TPEC) 2027
+* Technical paper reviewer (subreviewer), IEEE Texas Power and Energy Conference (TPEC) 2027; reviewed five paper submissions (2026)
 * Volunteer judge, ISACA Foundation scholarships (November 2026): reviewed 30–31 of 2,000+ applications
 * IEEE South Plains Section — Educational Activities Leader (2025–2027), supporting engineering education, technical curriculum review, STEM advancement, and regional educational activities
 * IEEE Computer Society Region 8 AI Caravan (2026) — Instructor, AI Viber track (32 hours, 16 online sessions, October–November 2026; course materials DOI: [10.5281/zenodo.23004667](https://doi.org/10.5281/zenodo.23004667)) and AI Junior track (slides and training module DOI: [10.5281/zenodo.23005192](https://doi.org/10.5281/zenodo.23005192))
@@ -122,10 +123,12 @@ Professional Memberships and Credentials
 * IEEE — Senior Member
 * IEEE Computer Society — Senior Member
 * Nigerian Institution of Professional Engineers and Scientists (NIPES) — Fellow and Corporate Member
-* British Computer Society (BCS) — Professional Member
-* Institution of Engineering and Technology (IET) — Member
+* British Computer Society (BCS) — Professional Member; chartered membership application submitted
+* Institution of Engineering and Technology (IET) — Member; chartered membership application submitted
 * Council for the Regulation of Engineering in Nigeria (COREN) — Licensed to practice
 * Nigerian Society of Engineers (NSE) — Corporate Member
+* Nigerian Institution of Electrical and Electronics Engineers (NIEEE) — Corporate Member
+* IEEE Young Professionals — Member
 * Society of Petroleum Engineers (SPE) — Professional Member
 * National Society of Black Engineers (NSBE) — Professional Member
 
