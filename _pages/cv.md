@@ -14,7 +14,7 @@ Information security engineer and independent researcher working at the intersec
 
 Research Record at a Glance
 ======
-* 80 citations; h-index 4; i10-index 3 ([Google Scholar](https://scholar.google.com/citations?user=XADxRNkAAAAJ), as of November 2026)
+* 86 citations; h-index 4; i10-index 3 ([Google Scholar](https://scholar.google.com/citations?user=XADxRNkAAAAJ), as of November 2026)
 * 145 verified peer reviews for IEEE Access (Web of Science reviewer record)
 * Technical Paper Reviewer, IEEE Texas Power and Energy Conference (TPEC) 2027
 * 10 peer-reviewed journal articles; 9 preprints; 4 graduate deposits, each with a DOI
