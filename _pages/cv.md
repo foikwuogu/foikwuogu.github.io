@@ -121,7 +121,7 @@ Professional Memberships and Credentials
 ======
 * IEEE — Senior Member
 * IEEE Computer Society — Senior Member
-* Nigerian Institution of Professional Engineers and Scientists (NIPES) — Corporate Member
+* Nigerian Institution of Professional Engineers and Scientists (NIPES) — Fellow and Corporate Member
 * British Computer Society (BCS) — Professional Member
 * Institution of Engineering and Technology (IET) — Member
 * Council for the Regulation of Engineering in Nigeria (COREN) — Licensed to practice
