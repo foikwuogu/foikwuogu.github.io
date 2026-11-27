@@ -8,7 +8,6 @@ The following professional memberships reflect my ongoing engagement with engine
 
 * **Institute of Electrical and Electronics Engineers (IEEE)** — Senior Member — Current
 * **IEEE Computer Society** — Senior Member — Current
-* **IEEE Young Professionals** — Member — Current
 * **British Computer Society (BCS), UK** — Professional Member — Current
 * **Institution of Engineering and Technology (IET), UK** — Member — Current
 * **Nigerian Institution of Professional Engineers and Scientists (NIPES)** — Fellow and Corporate Member — Current

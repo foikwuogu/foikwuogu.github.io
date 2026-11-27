@@ -128,7 +128,6 @@ Professional Memberships and Credentials
 * Council for the Regulation of Engineering in Nigeria (COREN) — Licensed to practice
 * Nigerian Society of Engineers (NSE) — Corporate Member
 * Nigerian Institution of Electrical and Electronics Engineers (NIEEE) — Corporate Member
-* IEEE Young Professionals — Member
 * Society of Petroleum Engineers (SPE) — Professional Member
 * National Society of Black Engineers (NSBE) — Professional Member
 
