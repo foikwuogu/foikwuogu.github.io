@@ -29,11 +29,11 @@ Critical Infrastructure and Energy OT Security &middot; Post-Quantum Cryptograph
 Professional Experience
 ======
 * **2025 – Present**: IT Client Support Technician, PPM Solutions, Inc. (PPMS), client engagement at Energy Transfer, Midland, Texas
-  * Supports enterprise IT infrastructure, cybersecurity, and identity management for PPMS's client Energy Transfer, a critical energy infrastructure operator
-  * Supports identity and access management using Microsoft Active Directory and Microsoft Entra ID across corporate and OT environments
-  * Contributes to access control, endpoint security, and vulnerability management practices intended to strengthen infrastructure resilience
-  * Works with engineering, security, and vendor teams on enterprise technology solutions and operational support
-  * Supports technology lifecycle and compliance processes aligned with IEC 62443, NIST guidance, and corporate security standards
+  * Provides end-user technical support and delivers enterprise desktop hardware refresh projects for PPMS's client Energy Transfer across its intrastate (Texas) locations, working on site at Energy Transfer's Midland facility with administrative access to the client's systems
+  * Delivers Energy Transfer's 2025 and 2026 Desktop Refresh projects for intrastate locations: imaging, configuring, and deploying workstations, installing corporate-approved software, and connecting networked printers
+  * Coordinates directly with end users to schedule equipment refreshes and minimize disruption to daily operations, including travel to remote field sites
+  * Manages IT asset inventory, equipment assignments, and asset lifecycle records in ServiceNow, and documents incidents, service requests, and resolutions in the enterprise ticketing system
+  * Provides in-person and remote troubleshooting for workstation hardware, software, operating systems, and peripherals, ensuring deployments comply with corporate IT standards
 
 * **2025**: IT Field Technician, Synergy Consulting Group, Inc., client engagement at Marathon Petroleum, Midland, Texas
   * Provided on-site network and infrastructure support for Synergy's client Marathon Petroleum across remote field and industrial facilities
