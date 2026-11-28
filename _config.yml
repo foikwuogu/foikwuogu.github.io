@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Ogochukwu Friday Ikwuogu"
 title_separator          : "-"
 name                     : &name "Ogochukwu Friday Ikwuogu"
-description              : &description "Information Security Engineer and Independent Researcher"
+description              : &description "Cybersecurity Researcher and IT Infrastructure Professional"
 url                      : "https://foikwuogu.github.io"
 baseurl                  : ""                                    # subpath if not using a user/org site, e.g. "/repo-name"
 repository               : "foikwuogu/foikwuogu.github.io"
@@ -49,7 +49,7 @@ plugins:
 author:
   name             : *name
   avatar           : "/images/profile.jpg"
-  bio              : "Information Security Engineer and Independent Researcher"
+  bio              : "Cybersecurity Researcher and IT Infrastructure Professional"
   location         : "Odessa, Texas, USA"
   employer         :
   uri              :

@@ -10,7 +10,7 @@ You can download a PDF copy of my CV [here](/files/friday-ikwuogu-cv.pdf). This 
 
 Professional Profile
 ======
-Information security engineer and independent researcher working at the intersection of cybersecurity, operational technology (OT), and U.S. energy infrastructure. I combine nearly a decade of hands-on network, identity, and security engineering in telecommunications and energy operations with an open, reproducible research program on oil-and-gas OT vulnerability prioritization, post-quantum cryptography (PQC) readiness for pipeline and grid systems, and the alignment of federal pipeline security requirements to technical controls. Research outputs are released as public datasets, software tools, technical reports, and preprints with persistent identifiers so that operators, regulators, and other researchers can reuse and verify them.
+Cybersecurity researcher and IT infrastructure professional working at the intersection of cybersecurity, operational technology (OT), and U.S. energy infrastructure. I combine nearly a decade of hands-on network, identity, and security engineering in telecommunications and energy operations with an open, reproducible research program on oil-and-gas OT vulnerability prioritization, post-quantum cryptography (PQC) readiness for pipeline and grid systems, and the alignment of federal pipeline security requirements to technical controls. Research outputs are released as public datasets, software tools, technical reports, and preprints with persistent identifiers so that operators, regulators, and other researchers can reuse and verify them.
 
 Research Record at a Glance
 ======
@@ -34,6 +34,9 @@ Professional Experience
   * Coordinates directly with end users to schedule equipment refreshes and minimize disruption to daily operations, including travel to remote field sites
   * Manages IT asset inventory, equipment assignments, and asset lifecycle records in ServiceNow, and documents incidents, service requests, and resolutions in the enterprise ticketing system
   * Provides in-person and remote troubleshooting for workstation hardware, software, operating systems, and peripherals, ensuring deployments comply with corporate IT standards
+  * Supports identity and access management using Microsoft Active Directory and Microsoft Entra ID across corporate and OT environments
+  * Contributes to access control, endpoint security, and vulnerability management practices intended to strengthen infrastructure resilience
+  * Supports technology lifecycle and compliance processes aligned with IEC 62443, NIST guidance, and corporate security standards
 
 * **2025**: IT Field Technician, Synergy Consulting Group, Inc., client engagement at Marathon Petroleum, Midland, Texas
   * Provided on-site network and infrastructure support for Synergy's client Marathon Petroleum across remote field and industrial facilities
