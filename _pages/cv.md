@@ -139,6 +139,7 @@ Professional Memberships and Credentials
 * IEEE — Senior Member
 * IEEE Computer Society — Senior Member
 * IEEE Communications Society and IEEE Power & Energy Society — Member (Senior Member grade)
+* IEEE Young Professionals — Member
 * Nigerian Institution of Professional Engineers and Scientists (NIPES) — Fellow and Corporate Member
 * British Computer Society (BCS) — Professional Member; chartered membership application submitted
 * Institution of Engineering and Technology (IET) — Member; chartered membership application submitted
