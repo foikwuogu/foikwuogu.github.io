@@ -28,33 +28,38 @@ Critical Infrastructure and Energy OT Security &middot; Post-Quantum Cryptograph
 
 Professional Experience
 ======
-* **2025 – Present**: IT Client Support Technician, PPM Solutions, Inc. (EPMS) / Energy Transfer, Midland, Texas
+* **2025 – Present**: IT Client Support Technician, PPM Solutions, Inc. (PPMS), client engagement at Energy Transfer, Midland, Texas
+  * Supports enterprise IT infrastructure, cybersecurity, and identity management for PPMS's client Energy Transfer, a critical energy infrastructure operator
   * Supports identity and access management using Microsoft Active Directory and Microsoft Entra ID across corporate and OT environments
   * Contributes to access control, endpoint security, and vulnerability management practices intended to strengthen infrastructure resilience
   * Works with engineering, security, and vendor teams on enterprise technology solutions and operational support
   * Supports technology lifecycle and compliance processes aligned with IEC 62443, NIST guidance, and corporate security standards
 
-* **2025**: IT Field Technician, Synergy Consulting Group, Inc. / Marathon Petroleum, Midland, Texas
-  * Deployed secure, resilient enterprise network infrastructure across geographically distributed operational sites
-  * Collaborated with engineering teams on integration of legacy OT environments with modern cloud-enabled infrastructure
-  * Supported operational reliability through infrastructure lifecycle management, standardized provisioning, and enterprise technology practices
-  * Supported telecommunications infrastructure for geographically distributed operational sites, including radio and microwave links, antennas, fiber, and SCADA telemetry connectivity for energy operations
+* **2025**: IT Field Technician, Synergy Consulting Group, Inc., client engagement at Marathon Petroleum, Midland, Texas
+  * Provided on-site network and infrastructure support for Synergy's client Marathon Petroleum across remote field and industrial facilities
+  * Provided on-site network support to remote field locations, including installation, removal, testing, maintenance, and troubleshooting of routers, switches, servers, and workstations
+  * Worked with architects and engineers on project-based facility discovery and remediation, and coordinated hardware replacement with on-site and remote personnel
+  * Supported telecommunications infrastructure for distributed operational sites, including radio and microwave links, antennas, fiber, and SCADA telemetry connectivity for energy operations
+  * Held a Transportation Worker Identification Credential (TWIC) for work at secure industrial and maritime facilities
 
-* **2024**: IT Technical Analyst, Ovation / ExxonMobil
-  * Resolved complex Tier III enterprise incidents using ServiceNow incident-management processes and analytics
-  * Supported Microsoft 365 identity modernization and secure remote-access solutions
+* **2024**: IT Technical Analyst (Contract Consultant), Ovation Workplace Services, Inc., client engagement at ExxonMobil
+  * Provided enterprise end-user and digital workplace support for Ovation's client ExxonMobil under a consultancy agreement
+  * Provided desktop and end-user support, resolving hardware, software, and access issues for enterprise users
+  * Carried out cutover activities for the enterprise migration from Windows 7 to Windows 10, migrating devices to daily targets
+  * Reported accurate migration and support data to the client
 
-* **2022**: Graduate Research Assistant, University of Texas Permian Basin, Odessa, Texas
-  * Supported the maintenance, availability, and security of campus computing and network infrastructure serving academic and research users
-  * Administered SQL databases and data-processing systems, building the data-handling and reproducibility practices later applied to public critical-infrastructure security datasets
-  * Conducted research on scalable and secure computing environments, including data security in fog-cloud IoT systems and the performance of AES and Camellia encryption
-  * Prepared technical documentation and research reports, and contributed to peer-reviewed publications in cybersecurity and secure computing
+* **2024**: Graduate Assistant, University of Texas Permian Basin, Odessa, Texas
+  * Graduate assistantship awarded through the Office of Graduate Studies (part-time, with tuition remission), held while completing the M.S. in Computer Science
+  * Supported the maintenance and availability of campus computing and network infrastructure serving academic and research users
+  * Supported SQL databases and data-processing systems
+  * Prepared technical documentation and reports, and contributed to graduate research in cybersecurity and secure computing (see Graduate Deposits below)
 
-* **2017**: IT Technical & Security Engineer, Unicus Technology
-  * Led design, procurement, and deployment of next-generation firewall solutions
-  * Developed and supported enterprise security policies, compliance programs, and cybersecurity awareness initiatives
-  * Supported the Petroleum Training Institute (PTI) ICT department on enterprise security projects, including next-generation firewall and IDS/IPS deployment
-  * Supported telecommunications and data-network infrastructure for institutional clients, including carrier circuits, fiber, VoIP, wireless access points, and Power over Ethernet (PoE) deployments
+* **2017**: IT/Technical Support Engineer, Unicus Technology (Unicus Campus), Effurun-Warri, Delta State, Nigeria
+  * Provided IT and technical support to Unicus offices, clients, and subsidiaries, including institutional clients such as the Petroleum Training Institute (PTI)
+  * Diagnosed and troubleshot software and hardware problems, and helped clients install and manage applications
+  * Resolved network issues and configured operating systems, including through remote support
+  * Supported the PTI ICT department on security projects, including next-generation firewall and IDS/IPS deployment
+  * Supported telecommunications and data-network infrastructure for institutional clients, including carrier circuits, fiber, VoIP, wireless access points, and Power over Ethernet (PoE)
 
 Independent Research Program
 ======
@@ -76,7 +81,7 @@ Entrepreneurial and Organizational Leadership
 
 Education
 ======
-* M.S., Computer Science — University of Texas Permian Basin, Odessa, Texas, USA (2024). GPA 4.00/4.00; Graduate Research Assistant, 2022–2024
+* M.S., Computer Science — University of Texas Permian Basin, Odessa, Texas, USA (2024). GPA 4.00/4.00; Graduate Assistant, 2024
 * M.S., Information Technology — National Open University of Nigeria (2019)
 * B.S., Electrical/Electronic Engineering — University of Ibadan, Nigeria (2011)
 
