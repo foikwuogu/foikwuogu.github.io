@@ -102,7 +102,7 @@ A Cryptographic Bill of Materials for the Pipeline Control Room is under review 
 
 Technical Writing and Media
 ======
-* **Quantum-Safe Pipeline Notes** (technical blog), 2026 – Present: monthly blog on post-quantum cryptography and OT security for U.S. oil and gas pipelines; each issue archived on Zenodo with a DOI ([read it](https://foikwuogu.github.io/quantum-safe-pipeline-notes/))
+* **[Quantum-Safe Pipeline Notes](https://foikwuogu.github.io/quantum-safe-pipeline-notes/)** (technical blog), 2026 – Present: monthly blog on post-quantum cryptography and OT security for U.S. oil and gas pipelines; each issue archived on Zenodo with a DOI ([read it](https://foikwuogu.github.io/quantum-safe-pipeline-notes/))
 * BusinessDay (Nigeria) — [AI and ML in Public Safety: Enhancing Security in Nigerian Cities](https://businessday.ng/opinion/article/ai-and-ml-in-public-safety-enhancing-security-in-nigerian-cities/)
 * BusinessDay (Nigeria) — [Securing Africa's Digital Future: Why Quantum Readiness Can't Wait](https://businessday.ng/opinion/article/securing-africas-digital-future-why-quantum-readiness-cant-wait/)
 * BusinessDay (Nigeria) — [Building a Digital-First Economy: The Pathway to Nigeria's $1 Trillion GDP Goal](https://businessday.ng/opinion/article/building-a-digital-first-economy-the-pathway-to-nigerias-1-trillion-gdp-goal/)
