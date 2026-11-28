@@ -28,8 +28,8 @@ Critical Infrastructure and Energy OT Security &middot; Post-Quantum Cryptograph
 
 Professional Experience
 ======
-* **2025 – Present**: IT Client Support Technician, PPM Solutions, Inc. (PPMS), client engagement at Energy Transfer, Midland, Texas
-  * Supports enterprise IT infrastructure, cybersecurity, and identity management in a critical energy infrastructure environment for PPMS's client Energy Transfer, including end-user support and desktop hardware refresh projects across its intrastate (Texas) locations, working on site in Midland with administrative access to the client's systems
+* **2025 – Present**: IT Client Support Technician, PPM Solutions, Inc. – Energy Transfer, Midland, Texas
+  * Supports enterprise IT infrastructure, cybersecurity, and identity management in a critical energy infrastructure environment at Energy Transfer, including end-user support and desktop hardware refresh projects across its intrastate (Texas) locations, working on site in Midland with administrative access to the client's systems
   * Supports identity and access management using Microsoft Active Directory and Microsoft Entra ID across corporate and OT environments
   * Contributes to access control, endpoint security, and vulnerability management practices intended to strengthen infrastructure resilience
   * Works with engineering, security, and vendor teams on enterprise technology solutions and operational support
@@ -39,8 +39,8 @@ Professional Experience
   * Manages IT asset inventory, equipment assignments, and asset lifecycle records in ServiceNow, and documents incidents, service requests, and resolutions in the enterprise ticketing system
   * Provides in-person and remote troubleshooting for workstation hardware, software, operating systems, and peripherals, ensuring deployments comply with corporate IT standards
 
-* **2025**: IT Field Technician, Synergy Consulting Group, Inc., client engagement at Marathon Petroleum, Midland, Texas
-  * Supported enterprise infrastructure modernization for mission-critical energy operations at Synergy's client Marathon Petroleum, providing on-site network and infrastructure support across remote field and industrial facilities
+* **2025**: IT Field Technician, Synergy Consulting Group, Inc. – Marathon Petroleum, Midland, Texas
+  * Supported enterprise infrastructure modernization for mission-critical energy operations at Marathon Petroleum, providing on-site network and infrastructure support across remote field and industrial facilities
   * Deployed secure, resilient enterprise network infrastructure across geographically distributed operational sites
   * Provided on-site network support to remote field locations, including installation, removal, testing, maintenance, and troubleshooting of routers, switches, servers, and workstations
   * Collaborated with engineering teams on integration of legacy OT environments with modern cloud-enabled infrastructure
@@ -49,8 +49,8 @@ Professional Experience
   * Supported telecommunications infrastructure for geographically distributed operational sites, including radio and microwave links, antennas, fiber, and SCADA telemetry connectivity for energy operations
   * Held a Transportation Worker Identification Credential (TWIC) for work at secure industrial and maritime facilities
 
-* **2024**: IT Technical Analyst (Contract Consultant), Ovation Workplace Services, Inc., client engagement at ExxonMobil
-  * Provided enterprise IT operations, infrastructure, and digital workplace support for Ovation's client ExxonMobil under a consultancy agreement
+* **2024**: IT Technical Analyst, Ovation – ExxonMobil
+  * Provided enterprise IT operations, infrastructure, and digital workplace support at ExxonMobil
   * Resolved complex Tier III enterprise incidents using ServiceNow incident-management processes and analytics
   * Supported Microsoft 365 identity modernization and secure remote-access solutions
   * Provided desktop and end-user support, resolving hardware, software, and access issues for enterprise users
